@@ -1,0 +1,15 @@
+{%extends 'layout.html'%}
+{% block title %}Добавить пост{% endblock%}
+{% block content %}
+<form action="/add" method="post">
+    <h1>Добавить пост</h1>
+
+    <label for="title">Заголовок</label>
+    <input type="text" id="title" name="title">
+
+    <label for="content">Содержание</label>
+    <textarea id="content" name="content"></textarea>
+
+    <button type="submit">Создать</button>
+</form>
+{%endblock%}

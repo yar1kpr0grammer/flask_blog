@@ -1,0 +1,5 @@
+{% extends "layout.html" %} {% block title %}{{ post.title }}{% endblock %} {%
+block content %} {% if post %}
+<h1>{{ post.title }}</h1>
+<p>{{ post.content }}</p>
+{% endif %} {% endblock%}

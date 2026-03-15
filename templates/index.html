@@ -1,0 +1,19 @@
+{% extends 'layout.html' %}
+
+{%block title%}Пользователи{% endblock %}
+
+{% block content %}
+    {% if posts %}
+        {% for post in posts %}
+            <a href="/post/{{post.id}}">
+                <div class="post">
+                    <h1>{{ post.title }}</h1>
+                    <a href="/delete/{{ post.id }}">🗑️</a>
+                </div>
+            </a>
+        {% endfor %}
+    {%else%}
+        <h1>Нет постов</h1>
+        <a href="/add">Создать пост</a>
+    {%endif%}
+{% endblock %}

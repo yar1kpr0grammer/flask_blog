@@ -1,0 +1,4 @@
+/instance
+/.venv
+/migrations
+/__pycache__
